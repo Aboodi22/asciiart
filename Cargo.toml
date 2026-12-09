@@ -1,0 +1,8 @@
+[package]
+name = "ascii_cam"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nokhwa = { version = "0.10", features = ["input-native"] }
+crossterm = "0.28"
